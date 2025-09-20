@@ -1,0 +1,46 @@
+body {
+  overflow-x: hidden;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.swiper-slide {
+  display: block;
+  position: relative;
+  height: 100%;
+  width: 100%;
+  background-color: transparent;
+}
+
+
+.swiper-pagination-bullet {
+  background-color: white !important;
+  transition-duration: 300ms !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: white !important; 
+  width: 20px !important;
+  border-radius: 10px !important;  
+}
+
+.feedback-pagination-bullet {
+  background-color: gainsboro !important;
+  transition-duration: 300ms !important;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin: 0 5px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.feedback-pagination-bullet-active {
+  background-color: orangered !important;
+  border-radius: 10px !important;
+}
